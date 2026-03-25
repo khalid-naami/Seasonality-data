@@ -4,6 +4,8 @@ A little Streamlit app that charts the seasonal returns of a stock or ETF.
 
 [ [Demo](https://ranaroussi-seasonality-main-s43qps.streamlit.app/) ]
 
+Legitimate support via [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=khalidnaami3@gmail.com&item_name=Support%20Project)
+
 The seasonality is based on the monthly cumulative returns of an asset over the years.
 
 ## Market Indicators
