@@ -348,7 +348,7 @@ st.markdown("""
     🚀 <b>Support the Project:</b> To further develop the project's infrastructure, please donate via PayPal: <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD">Donate</a>
 </div>
 <div class="custom-notice">
-    📊 <b>Options Data:</b> <a href="https://strikevision-master.streamlit.app/">StrikeVision Analytics</a>
+    📊 <b>Options Data Live:</b> <a href="https://strikevision-master.streamlit.app/">StrikeVision Analytics</a>
 </div>
 <div class="custom-notice" style="font-size: 14px; opacity: 0.8;">
     ⚠️ <b>NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.</b>
