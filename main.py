@@ -330,7 +330,7 @@ def color_map(val):
 st.title("Seasonality stock charting")
 st.markdown("""A little app that charts the seasonal returns of a stock or ETF.
 
-- Legitimate support via paypal [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=khalidnaami3@gmail.com&item_name=Support%20Project)
+- Legitimate support via [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
 """)
 
 st.write("NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.")
@@ -1656,7 +1656,8 @@ st.divider()
 st.markdown(
     """
     <div style='text-align: center; color: #666;'>
-        Institutional Grade Seasonality Terminal • Data provided by Yahoo Finance & Dedicated Fetchers
+        Institutional Grade Seasonality Terminal • Data provided by Yahoo Finance & Dedicated Fetchers • 
+        <a href='https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD' style='color: #666; text-decoration: none;'>Support the Project</a>
     </div>
     """,
     unsafe_allow_html=True
