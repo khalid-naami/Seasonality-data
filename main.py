@@ -330,13 +330,23 @@ def color_map(val):
 st.title("Seasonality stock charting")
 st.markdown("""A little app that charts the seasonal returns of a stock or ETF.
 
-- Legitimate support via [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
+### Support the Project
+To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
+
+Or send directly to: khalidnaami3@gmail.com
 """)
 
 st.write("NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.")
 st.markdown("""---""")
 
 # --- Global Settings in Sidebar ---
+st.sidebar.markdown("""
+### Support the Project
+To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
+
+Or send directly to: khalidnaami3@gmail.com
+---
+""")
 st.sidebar.header("Global Settings")
 data_source = st.sidebar.radio(
     "Data Source", 
