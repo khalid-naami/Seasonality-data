@@ -328,23 +328,41 @@ def color_map(val):
     return f'background-color: {color}'
 
 st.title("Seasonality stock charting")
-st.markdown("""A little app that charts the seasonal returns of a stock or ETF.
-
-### Support the Project
-To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
-
-[Options Data](https://strikevision-master.streamlit.app/)
-""")
-
-st.write("NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.")
-st.markdown("""---""")
+st.markdown("""
+<style>
+.custom-notice {
+    color: #00ff85;
+    font-size: 16px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+.custom-notice a {
+    color: #00ff85;
+    text-decoration: underline;
+}
+</style>
+<div class="custom-notice">
+    💡 A little app that charts the seasonal returns of a stock or ETF.
+</div>
+<div class="custom-notice">
+    🚀 <b>Support the Project:</b> To further develop the project's infrastructure, please donate via PayPal: <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD">Donate</a>
+</div>
+<div class="custom-notice">
+    📊 <b>Options Data:</b> <a href="https://strikevision-master.streamlit.app/">StrikeVision Analytics</a>
+</div>
+<div class="custom-notice" style="font-size: 14px; opacity: 0.8;">
+    ⚠️ <b>NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.</b>
+</div>
+""", unsafe_allow_html=True)
+st.markdown("---")
 
 # --- Global Settings in Sidebar ---
 st.sidebar.markdown("""
-### Support the Project
-To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
----
-""")
+<div style="color: #00ff85; font-size: 16px; font-weight: 500;">
+    🚀 <b>Support the Project:</b> <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD" style="color: #00ff85; text-decoration: underline;">Donate</a>
+</div>
+<hr style="border-color: #00ff85; opacity: 0.3;">
+""", unsafe_allow_html=True)
 st.sidebar.header("Global Settings")
 data_source = st.sidebar.radio(
     "Data Source", 
