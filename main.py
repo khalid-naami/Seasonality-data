@@ -342,6 +342,7 @@ st.sidebar.markdown("""
 ### Support the Project
 To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
 ---
+[Options Data](https://strikevision-master.streamlit.app/)
 """)
 st.sidebar.header("Global Settings")
 data_source = st.sidebar.radio(
