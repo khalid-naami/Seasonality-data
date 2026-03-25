@@ -330,7 +330,7 @@ def color_map(val):
 st.title("Seasonality stock charting")
 st.markdown("""A little app that charts the seasonal returns of a stock or ETF.
 
-- Legitimate support via [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=khalidnaami3@gmail.com&item_name=Support%20Project)
+- Legitimate support via paypal [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=khalidnaami3@gmail.com&item_name=Support%20Project)
 """)
 
 st.write("NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.")
