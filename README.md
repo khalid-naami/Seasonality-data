@@ -7,8 +7,6 @@ A little Streamlit app that charts the seasonal returns of a stock or ETF.
 ### Support the Project
 To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
 
-Or send directly to: khalidnaami3@gmail.com
-
 The seasonality is based on the monthly cumulative returns of an asset over the years.
 
 ## Market Indicators
