@@ -6,3 +6,4 @@ pandas
 pandas-datareader
 python-dotenv
 requests
+setuptools
