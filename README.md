@@ -4,7 +4,10 @@ A little Streamlit app that charts the seasonal returns of a stock or ETF.
 
 [ [Demo](https://ranaroussi-seasonality-main-s43qps.streamlit.app/) ]
 
-Legitimate support via [khalidnaami3@gmail.com](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
+### Support the Project
+To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
+
+Or send directly to: khalidnaami3@gmail.com
 
 The seasonality is based on the monthly cumulative returns of an asset over the years.
 
@@ -102,7 +105,5 @@ streamlit run main.py
 4. Click **"New app"**.
 5. Select your repository, branch, and the main file path (`main.py`).
 6. Click **"Deploy"**.
-
-
 
 NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.
