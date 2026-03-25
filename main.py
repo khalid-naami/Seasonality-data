@@ -1,4 +1,3 @@
-import setuptools
 import altair as alt
 import yfinance as yf
 import streamlit as st
