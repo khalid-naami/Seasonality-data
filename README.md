@@ -2,7 +2,7 @@
 
 A little Streamlit app that charts the seasonal returns of a stock or ETF.
 
-[ [Demo](https://ranaroussi-seasonality-main-s43qps.streamlit.app/) ]
+[ [Demo](https://ranaroussi-seasonality-main-s43qps.streamlit.app/) ] [ [Options Data](https://strikevision-master.streamlit.app/) ]
 
 ### Support the Project
 To further develop the project's infrastructure, please donate via PayPal: [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD)
