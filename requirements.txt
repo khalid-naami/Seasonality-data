@@ -3,7 +3,6 @@ altair
 streamlit
 numpy
 pandas
-pandas-datareader
 python-dotenv
 requests
 setuptools
