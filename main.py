@@ -8,7 +8,7 @@ st.set_page_config(page_title="Seasonal stock charts", page_icon='https://img.ic
 
 import pandas as pd
 import numpy as np
-import pandas_datareader.data as web
+# import pandas_datareader.data as web # Removed due to TypeError in latest Pandas/Pandas-Datareader
 import datetime
 import os
 import requests
@@ -95,14 +95,7 @@ def fetch_raw_data(ticker, source="Yahoo Finance"):
         processed = map_ticker(t, "Stooq")
         if not processed: return None, None
         
-        # 1. Try standard DataReader
-        try:
-            data = web.DataReader(processed, 'stooq', start='1900-01-01')
-            if data is not None and not data.empty:
-                return data.sort_index(), processed
-        except: pass
-        
-        # 2. Fallback to Direct CSV
+        # Use Direct CSV Fetcher (web.DataReader is broken in recent Pandas)
         direct_data = fetch_stooq_direct(processed)
         if direct_data is not None and not direct_data.empty:
              return direct_data, processed
