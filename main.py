@@ -341,7 +341,7 @@ st.markdown("""
     📊 <a href="https://dashboardoptions.com/" style="color:#00ff85; font-weight:700; font-size:16px; text-decoration:none;">Dashboard Options</a> — A leading platform in financial market analysis
 </div>
 <div class="custom-notice">
-    🌐 <a href="https://dashboardoptions.com/">dashboardoptions.com</a> · <a href="https://khalidnaami.com/">Khalid Naami</a> · <a href="https://github.com/khalid-naami">GitHub</a> · <a href="https://x.com/DashboardOption">𝕏</a> · <a href="https://www.linkedin.com/company/dashboard-options/">LinkedIn</a> · <a href="https://www.instagram.com/dashboardoptions/">Instagram</a> · <a href="https://discord.gg/NRSzCYRzpJ">Discord</a> · <a href="https://t.me/dashboardoptions">Telegram</a> · <a href="https://www.youtube.com/@DashboardOptions">YouTube</a>
+    <a href="https://khalidnaami.com/">Khalid Naami</a> · <a href="https://github.com/khalid-naami">GitHub</a> · <a href="https://x.com/DashboardOption">𝕏</a> · <a href="https://www.linkedin.com/company/dashboard-options/">LinkedIn</a> · <a href="https://www.instagram.com/dashboardoptions/">Instagram</a> · <a href="https://discord.gg/NRSzCYRzpJ">Discord</a> · <a href="https://t.me/dashboardoptions">Telegram</a> · <a href="https://www.youtube.com/@DashboardOptions">YouTube</a>
 </div>
 <div class="custom-notice" style="font-size: 14px; opacity: 0.8;">
     ⚠️ <b>NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.</b>
