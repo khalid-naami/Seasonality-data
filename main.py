@@ -338,10 +338,7 @@ st.markdown("""
     💡 A little app that charts the seasonal returns of a stock or ETF.
 </div>
 <div class="custom-notice">
-    🚀 <b>Support the Project:</b> To further develop the project's infrastructure, please donate via PayPal: <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD">Donate</a>
-</div>
-<div class="custom-notice">
-    📊 <b>Options Data Live:</b> <a href="https://strikevision-master.streamlit.app/">StrikeVision Analytics</a>
+    🌐 <b>Dashboard Options:</b> <a href="https://dashboardoptions.com/">dashboardoptions.com</a> · <a href="https://khalidnaami.com/">Khalid Naami</a> · <a href="https://github.com/khalid-naami">GitHub</a> · <a href="https://x.com/DashboardOption">𝕏</a> · <a href="https://www.linkedin.com/company/dashboard-options/">LinkedIn</a> · <a href="https://www.instagram.com/dashboardoptions/">Instagram</a> · <a href="https://discord.gg/NRSzCYRzpJ">Discord</a> · <a href="https://t.me/dashboardoptions">Telegram</a> · <a href="https://www.youtube.com/@DashboardOptions">YouTube</a>
 </div>
 <div class="custom-notice" style="font-size: 14px; opacity: 0.8;">
     ⚠️ <b>NOT A FINANCIAL ADVICE. USE AT YOUR OWN RISK.</b>
@@ -351,8 +348,9 @@ st.markdown("---")
 
 # --- Global Settings in Sidebar ---
 st.sidebar.markdown("""
-<div style="color: #00ff85; font-size: 16px; font-weight: 500;">
-    🚀 <b>Support the Project:</b> <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD" style="color: #00ff85; text-decoration: underline;">Donate</a>
+<div style="color: #00ff85; font-size: 14px; font-weight: 500;">
+    🌐 <a href="https://dashboardoptions.com/" style="color: #00ff85;">Dashboard Options</a> · <a href="https://khalidnaami.com/" style="color: #00ff85;">Khalid Naami</a><br>
+    <a href="https://github.com/khalid-naami" style="color: #888;">GitHub</a> · <a href="https://x.com/DashboardOption" style="color: #888;">𝕏</a> · <a href="https://www.linkedin.com/company/dashboard-options/" style="color: #888;">LinkedIn</a> · <a href="https://www.instagram.com/dashboardoptions/" style="color: #888;">Instagram</a> · <a href="https://discord.gg/NRSzCYRzpJ" style="color: #888;">Discord</a> · <a href="https://t.me/dashboardoptions" style="color: #888;">Telegram</a> · <a href="https://www.youtube.com/@DashboardOptions" style="color: #888;">YouTube</a>
 </div>
 <hr style="border-color: #00ff85; opacity: 0.3;">
 """, unsafe_allow_html=True)
@@ -1675,8 +1673,16 @@ st.divider()
 st.markdown(
     """
     <div style='text-align: center; color: #666;'>
-        Institutional Grade Seasonality Terminal • Data provided by Yahoo Finance & Dedicated Fetchers • 
-        <a href='https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=khalidnaami3@gmail.com&item_name=Support%20Seasonality%20Project&currency_code=USD' style='color: #666; text-decoration: none;'>Support the Project</a>
+        Institutional Grade Seasonality Terminal • Data provided by Yahoo Finance & Dedicated Fetchers •
+        <a href='https://dashboardoptions.com/' style='color: #00ff85; text-decoration: none;'>dashboardoptions.com</a> ·
+        <a href='https://khalidnaami.com/' style='color: #00ff85; text-decoration: none;'>Khalid Naami</a> ·
+        <a href='https://github.com/khalid-naami' style='color: #666; text-decoration: none;'>GitHub</a> ·
+        <a href='https://x.com/DashboardOption' style='color: #666; text-decoration: none;'>𝕏</a> ·
+        <a href='https://www.linkedin.com/company/dashboard-options/' style='color: #666; text-decoration: none;'>LinkedIn</a> ·
+        <a href='https://www.instagram.com/dashboardoptions/' style='color: #666; text-decoration: none;'>Instagram</a> ·
+        <a href='https://discord.gg/NRSzCYRzpJ' style='color: #666; text-decoration: none;'>Discord</a> ·
+        <a href='https://t.me/dashboardoptions' style='color: #666; text-decoration: none;'>Telegram</a> ·
+        <a href='https://www.youtube.com/@DashboardOptions' style='color: #666; text-decoration: none;'>YouTube</a>
     </div>
     """,
     unsafe_allow_html=True
