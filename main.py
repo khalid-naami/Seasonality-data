@@ -337,7 +337,7 @@ st.markdown("""
 <div class="custom-notice">
     💡 A little app that charts the seasonal returns of a stock or ETF.
 </div>
-<div class="custom-notice" style="text-align:center;">
+<div class="custom-notice">
     📊 <a href="https://dashboardoptions.com/" style="color:#00ff85; font-weight:700; font-size:16px; text-decoration:none;">Dashboard Options</a> — A leading platform in financial market analysis
 </div>
 <div class="custom-notice">
